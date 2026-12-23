@@ -6,7 +6,7 @@ class Output
 {
     public static function with(
         string $theme = 'default',
-        string $title = null,
+        ?string $title = null,
         string $description = '',
         array $baseUrls = [],
         array $exampleLanguages = ['bash', 'javascript'],
@@ -14,7 +14,7 @@ class Output
         string $lastUpdated = 'Last updated: {date:F j, Y}',
         string $introText = '',
         array $groupsOrder = [],
-        array $type = null, /* tuple */
+        ?array $type = null, /* tuple */
         array $postman = ['enabled' => true],
         array $openApi = ['enabled' => true],
         array $tryItOut = ['enabled' => true],
@@ -42,7 +42,7 @@ class Output
     public static function laravelType(
         bool $addRoutes = true,
         string $docsUrl = '/docs',
-        string $assetsDirectory = null,
+        ?string $assetsDirectory = null,
         array $middleware = [],
     ): array {
         return ['laravel', get_defined_vars()];
@@ -84,7 +84,7 @@ class Output
 
     public static function tryItOut(
         bool $enabled = true,
-        string $baseUrl = null,
+        ?string $baseUrl = null,
         bool $useCsrf = false,
         string $csrfUrl = '/sanctum/csrf-cookie',
     ): array {

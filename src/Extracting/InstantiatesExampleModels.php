@@ -17,10 +17,10 @@ trait InstantiatesExampleModels
      * @return \Illuminate\Database\Eloquent\Model|object|null
      */
     protected function instantiateExampleModel(
-        string $type = null,
+        ?string $type = null,
         array $factoryStates = [],
         array $relations = [],
-        ReflectionFunctionAbstract $transformationMethod = null
+        ?ReflectionFunctionAbstract $transformationMethod = null
     ) {
         // If the API Resource uses an empty resource, there won't be an example model
         if ($type == null && $transformationMethod == null) {

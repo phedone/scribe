@@ -187,7 +187,7 @@ class GetFromLaravelAPI extends Strategy
      *
      * @param  string|null  $alternateParamName A second paramName to try, if the original paramName isn't in the URL.
      */
-    protected function getNameOfUrlThing(string $url, string $paramName, string $alternateParamName = null): ?string
+    protected function getNameOfUrlThing(string $url, string $paramName, ?string $alternateParamName = null): ?string
     {
         $parts = explode('/', $url);
         if (count($parts) === 1) {

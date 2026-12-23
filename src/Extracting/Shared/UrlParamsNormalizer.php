@@ -144,7 +144,7 @@ class UrlParamsNormalizer
         Route $route,
         string $paramName,
         array $typeHintedEloquentModels = [],
-        string $default = null
+        ?string $default = null
     ): ?string {
         if ($binding = self::getInlineRouteKey($route, $paramName)) {
             return $binding;
