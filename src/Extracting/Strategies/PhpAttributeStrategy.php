@@ -34,7 +34,7 @@ abstract class PhpAttributeStrategy extends Strategy
     /**
      * @return array{array<T>, array<T>, array<T>}
      */
-    protected function getAttributes(ReflectionFunctionAbstract $method, ReflectionClass $class = null): array
+    protected function getAttributes(ReflectionFunctionAbstract $method, ?ReflectionClass $class = null): array
     {
         $attributesOnMethod = collect(static::$attributeNames)
             ->flatMap(fn (string $name) => $method->getAttributes($name, ReflectionAttribute::IS_INSTANCEOF))

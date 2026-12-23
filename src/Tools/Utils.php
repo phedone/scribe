@@ -131,7 +131,7 @@ class Utils
         throw new Exception("Couldn't get class and method names for route " . c::getRouteRepresentation($route) . '.');
     }
 
-    public static function deleteDirectoryAndContents(string $dir, string $workingDir = null): void
+    public static function deleteDirectoryAndContents(string $dir, ?string $workingDir = null): void
     {
         if (class_exists(LocalFilesystemAdapter::class)) {
             // Flysystem 2+
